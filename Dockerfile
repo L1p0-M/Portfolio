@@ -21,7 +21,8 @@ USER nginx
 
 EXPOSE 8080
 
-HEALTHCHECK --interval=60s --timeout=3s CMD wget -qO- http://localhost:8080/ || exit 1
+HEALTHCHECK --interval=60s --timeout=3s \
+    CMD wget --no-verbose --tries=1 --spider http://127.0.0.1:8080 || exit 1
 
 ENTRYPOINT ["tini", "--"]
 CMD ["nginx", "-g", "daemon off;"]
