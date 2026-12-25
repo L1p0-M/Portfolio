@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Martin Lipovics — My Linux journey">
+    <meta name="author" content="Lipovics Martin">
+    <title>Martin Lipovics — My Linux journey</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- ==================== Includes ==================== -->
+    <!--# include virtual="/includes/navbar.html" -->
+
+    <section style="padding-top: 120px; padding-bottom: 0; max-width: var(--max-width); margin: 0 auto;">
+    <a href="/#about" class="project-link" style="margin-bottom: 2rem; display: inline-flex;">
+        ← Back
+    </a>
+    </section>
+
+    <!-- ==================== About My Journey ==================== -->
+
+    <section id="journey_beginning" class="section section-alt">
+        <div class="section-divider"></div>
+        <h2 class="section-title">The beginning of my Linux journey</h2>
+        <p class="section-subtitle">Learning the basics</p>
+        <div class="about-text">
+            <p>
+                My Linux journey began when I received my first Android phone at the age of 10.
+                It was a Samsung Galaxy Mini running Android 2.3.6, and I quickly became interested
+                in <strong>customizing every aspect</strong> of its appearance and advanced system settings.
+                This led me to learn about Android and the <strong>Linux</strong> kernel on which it is built.
+            </p>
+            <p>
+                I started by rooting the device to gain access to system files, then explored custom
+                recoveries and ROMs. With the help of <strong>ODIN</strong>, I installed my first recovery
+                and flashed <strong>CyanogenMod</strong> as my first custom ROM. Through this process, I learned fundamental
+                Linux concepts, including <strong>permissions</strong>, the principle that
+                <strong>"everything is a file"</strong>, and basic terminal usage.
+            </p>
+            <p>
+                Android modding also taught me that <strong>with greater system access comes greater responsibility.</strong>
+                Incorrect permissions and syntax errors in modified <strong>systemui.apk</strong> files often
+                left my device stuck in bootloops. These experiences demonstrated the importance of
+                <strong>regular, reliable backups</strong>.
+            </p>
+        </div>
+    </section>
+    <section id="journey_cybersec" class="section">
+        <div class="section-divider"></div>
+        <h2 class="section-title">Advancing into Cybersecurity</h2>
+        <p class="section-subtitle">Getting deep into Linux</p>
+        <div class="about-text">
+            <p>
+                At the time, my modified phone did not have access to mobile internet.
+                This limitation led me to become curious about <strong>wireless networks</strong> and the technologies
+                that protect them.
+            </p>
+            <p>
+                I began learning how devices authenticate with Wi-Fi networks and how protocols such as
+                <strong>WPA2</strong> and <strong>WEP</strong> work. My focus was on understanding these
+                systems in authorized environments, a curiosity that became the starting point of my
+                cybersecurity journey. I installed <strong>Kali Linux</strong> on my laptop alongside
+                Windows and began practical, hands-on study.
+            </p>
+            <p>
+                I studied networking concepts such as <strong>Wi-Fi authentication</strong>, handshakes,
+                <strong>VLANs</strong>, <strong>firewalls</strong>, routers, and <strong>DHCP</strong>.
+                One of my first milestones was successfully accessing my home network
+                and router in a controlled test, which strengthened my understanding of how these
+                technologies are connected.
+            </p>
+            <p>
+                I then expanded my interests beyond network administration and began studying
+                <strong>system exploitation</strong>.
+            </p>
+            <p>
+                I found the platform <a href="https://hackthebox.com"><strong>HackTheBox</strong></a>.
+                By that time, I was comfortable using the Linux terminal and navigating its file system.
+                I started with beginner machines and gradually progressed to <strong>more difficult challenges</strong>.
+                I learned to approach security from an <strong>attacker's perspective</strong> while staying within an
+                authorized training environment. Vulnerabilities ranged from simple SQL injection flaws
+                to vulnerable dependencies that could be exploited with <strong>custom Python scripts</strong>.
+                Gaining <strong>initial access</strong> and escalating privileges to <strong>root</strong> became increasingly engaging,
+                with some challenges taking <strong>several days to complete</strong>.
+            </p>
+        </div>
+    </section>
+    <section id="journey_server" class="section section-alt">
+        <div class="section-divider"></div>
+        <h2 class="section-title">My first Server</h2>
+        <p class="section-subtitle">Learning to keep a system running</p>
+        <div class="about-text">
+            <p>
+                After working with <a href="https://hackthebox.com">HackTheBox</a>, I had developed
+                knowledge in networking, Linux system internals, cybersecurity, and Bash and Python
+                scripting. I spent much of my time in the terminal and frequently used SSH to manage
+                systems. I later discovered the <strong>Raspberry Pi</strong>, a compact computer capable
+                of running <strong>Linux</strong>, and purchased my first one.
+            </p>
+            <p>
+                Installing <strong>Debian</strong> in headless mode was straightforward, but hosting websites and services
+                on the device led me to explore <strong>Docker</strong>.
+            </p>
+            <p>
+                I learned how containers work, beginning with basic Docker run commands before writing
+                my first <strong>docker-compose.yaml</strong> file. Once the services were running, the
+                next challenge was keeping them <strong>available and maintained</strong>. Container dependencies were
+                manageable, but updating images and migrating deprecated features required ongoing attention.
+                This motivated me to monitor both the <strong>services and the host system</strong>.
+            </p>
+            <p>
+                As my resource needs grew, I added two more Raspberry Pis and began learning
+                <strong>Kubernetes with k3s</strong>. The resulting cluster performed well for its size,
+                but limited scalability led me to migrate to a Mini PC running <strong>Proxmox</strong>.
+                This environment introduced me to <strong>virtualization</strong>, <strong>LXC containers</strong>,
+                <strong>hardware passthrough</strong>, and more advanced infrastructure management.
+            </p>
+            <p>
+                I expanded storage using HDDs connected through SATA-to-USB adapters. As the setup grew,
+                managing USB switches and external power supplies became increasingly complex, which led
+                to my next hardware upgrade: a used enterprise server.
+            </p>
+        </div>
+    </section>
+    <section id="journey_arch" class="section">
+        <div class="section-divider"></div>
+        <h2 class="section-title">Building a Linux System</h2>
+        <p class="section-subtitle">DIY Linux on my Laptop</p>
+        <div class="about-text">
+            <p>
+                Because of my work with servers, I was already using Linux approximately 99% of the time and had
+                developed a strong interest in <strong>Linux kernels</strong>, system internals, and the terminal.
+                I therefore replaced Windows on my laptop with <strong>Arch Linux</strong>, a distribution built around
+                simplicity, transparency, and user control. The installation provides only a minimal ISO and a terminal,
+                so I completed the entire setup myself, including <strong>disk partitioning</strong>, kernel installation,
+                <strong>chroot configuration</strong>, package selection, and bootloader setup with
+                <strong>systemd-boot</strong>. Every component, from audio support to desktop services,
+                was selected and configured according to my requirements.
+                I chose <strong>Hyprland</strong>, a tiling Wayland compositor, to retain complete control over the system
+                while keeping the desktop lightweight and highly customizable.
+            </p>
+            <p>
+                After installing Arch Linux and Hyprland, I customized the system to reflect my preferred workflow and visual style.
+                When existing packages did not meet those requirements, I developed my own solution from scratch:
+                <a href="https://github.com/l1p0-m/l1p0-menus">L1p0-Menus</a>.
+                This <strong>event-driven system component</strong> integrates with <strong>D-Bus</strong> to manage
+                display brightness, audio input and output devices, volume, Bluetooth, network connectivity,
+                battery status, performance profiles, weather, and calendar information.
+                It consumes <strong>0% CPU while idle</strong> and performs work only when triggered by a D-Bus event
+                or direct user interaction.
+            </p>
+        </div>
+    </section>
+    <section id="journey_enterprise" class="section section-alt">
+        <div class="section-divider"></div>
+        <h2 class="section-title">Building an Enterprise-Level Homelab</h2>
+        <p class="section-subtitle">Production System</p>
+        <div class="about-text">
+            <p>
+                I found a competitively priced, one-year-old <strong>Supermicro enterprise server</strong> for my first
+                dedicated rack system. I added an <strong>uninterruptible power supply</strong>, a managed HP switch, and
+                a rack enclosure to provide a <strong>reliable and organized foundation</strong>. Through this setup,
+                I developed practical experience with <strong>IPMI, ECC memory, network bridges, HBAs,
+                ZFS, NFS, and SMB</strong>.
+            </p>
+            <p>
+                I initially relied on scheduled backups, but I wanted a more resilient strategy based on
+                the <strong>3-2-1 backup rule</strong>. I expanded the rack with a second Supermicro server and configured
+                a <strong>weekly backup job</strong> that uses ZFS snapshots and replication. I also created a script to
+                <strong>encrypt uploaded data</strong> before storing it in cloud storage.
+            </p>
+            <p>
+                The primary storage system is a virtualized NAS with its HBA passed through for direct
+                access. ZFS mirrored pools provide redundancy across pairs of drives. As <strong>public-facing
+                services</strong> became an increasingly important part of the environment, I recognized the need
+                for dedicated network security in addition to Cloudflare protection. I converted another
+                Supermicro server into a <strong>firewall appliance</strong> configured for <strong>VLANs</strong>,
+                <strong>DNS</strong>, <strong>DHCP</strong>, and <strong>custom firewall rules</strong>.
+            </p>
+            <p>
+                With monitoring, backups, and security controls in place, I gained extensive experience
+                diagnosing issues by reviewing <strong>system and application logs</strong>.
+            </p>
+            <p>
+                The introduction of <strong>ChatGPT</strong> inspired me to explore <strong>running large language models</strong> on
+                my own hardware. I built a dedicated server using a Supermicro motherboard, an
+                <strong>RTX 3060 GPU</strong>, and <strong>128 GB of RAM</strong>. This system is
+                powerful enough to run local models and experiment with parameter-efficient fine-tuning
+                using <strong>QLoRA</strong>.
+            </p>
+            <p>
+                After completing the infrastructure, I focused on the final piece: maintaining clear,
+                thorough documentation.
+            </p>
+        </div>
+    </section>
+    <section id="journey_devops" class="section">
+        <div class="section-divider"></div>
+        <h2 class="section-title">Getting into DevOps</h2>
+        <p class="section-subtitle">Managing the homelab through infrastructure as code</p>
+        <div class="about-text">
+            <p>
+                Maintaining traditional Markdown documentation by hand quickly proved insufficient to keep a complex homelab consistent and reproducible.
+                Moving to a fully <strong>GitOps</strong>- and <strong>Infrastructure as Code</strong>-based operating model solved that drift at the source.
+            </p>
+            <p>
+                Drawing on hands-on experience across <strong>hardware</strong>, <strong>virtualization</strong>, <strong>security</strong>,
+                <strong>Docker</strong>, <strong>Kubernetes</strong>, <strong>Python</strong>, and <strong>Bash</strong>,
+                I represented the entire stack as code—including virtual machines, networking, DNS, reverse proxy rules, and logical <strong>TrueNAS</strong> shares and maintenance tasks.
+                After studying <strong>Terraform</strong> for a week, I migrated the infrastructure <strong>without downtime or destructive changes</strong>, building a solid grasp of state, locking, providers, and reusable modules.
+                <strong>Cloudflare R2</strong> stores the remote state since my domain and edge routing were already managed through Cloudflare.
+            </p>
+            <p>
+                After bringing the infrastructure under version control, I used Ansible to automate system configuration.
+                Within a week, the complete configuration of my main node was consolidated into a maintainable <code>site.yml</code> playbook using <strong>Ansible</strong>.
+                To keep documentation and inventory aligned automatically, a post-merge Python generator parses Terraform outputs to update Ansible inventory files and READMEs, while my <strong>Cortana-Renovate</strong> bot opens pull requests for provider and container image updates.</p>
+            </p>
+            <p>
+                Secret management was built into the repository from day one. Sensitive values are encrypted with <strong>SOPS and age</strong> and decrypted only inside deployment workflows.
+                <strong>GitHub Actions</strong> runs on <strong>ephemeral, self-hosted runners</strong> hosted in a virtual machine, where a custom Docker image orchestrates runner creation on demand so credentials and environment variables are wiped after every job.</p>
+            </p>
+            <p>
+                For full recovery, the repository includes a <strong>Python-based disaster recovery script</strong> alongside a documented <code>.env.template</code> file covering the <strong>SOPS key</strong> and <strong>Terraform backend secrets</strong>.
+                On a fresh <strong>Arch Linux</strong>, <strong>Ubuntu</strong>, or <strong>Debian</strong> host, the script bootstraps its own virtual environment, installs required CLI dependencies, and rebuilds the stack end to end.
+                Interactive prompts accept freshly generated <strong>API keys and credentials</strong> via <code>TF_VAR_</code> overrides, falling back to SOPS defaults when left empty.</p>
+                Turning recovery into a repeatable, documented, and largely unattended process.
+            </p>
+            <p>
+                Once the <strong>CI/CD workflows</strong> could deploy directly from GitHub, I protected the main branch to prevent unreviewed changes from affecting services or infrastructure.
+                Pull requests now trigger <strong>Trivy container vulnerability scans</strong>, <strong>Python, YAML, and Ansible linters</strong>,
+                <strong>Terraform validation and plans</strong>, <strong>Docker Compose validation</strong>,
+                <strong>CodeQL</strong> analysis, and <strong>Gitleaks</strong> secret detection.
+                <strong>Scan results and Terraform plans</strong> are posted on pull requests to make technical changes easier to review.
+            </p>
+            <p>
+                As the homelab matured into a <strong>protected production environment</strong> with GitHub as the source of truth, I introduced a dedicated development VM for testing changes before deployment.
+                To prevent configuration drift and accumulated test artifacts, I treat this environment as <strong>ephemeral</strong>. An automated workflow now destroys, recreates, and configures the VM <strong>on demand</strong>, providing a clean testing environment every time.
+            </p>
+            <p>
+                With a background in <strong>Linux</strong> and a strong foundation in <strong>systems thinking</strong>,
+                I found that DevOps brings together the disciplines I have developed throughout my journey.
+                I enjoy <strong>designing reliable systems</strong>, <strong>automating operations</strong>,
+                and maintaining <strong>secure, continuously available environments</strong>.
+            </p>
+        </div>
+    </section>
+    <section id="journey_now" class="section section-alt">
+        <div class="section-divider"></div>
+        <h2 class="section-title">Looking Ahead</h2>
+        <p class="section-subtitle"></p>
+        <div class="about-text">
+            <p>
+                From bootlooping my first Android phone at ten to running a self-documenting, version-controlled homelab, the driving force has stayed the same:
+                <strong>wanting to understand how systems actually work beneath the surface.</strong> The biggest shift over the years has been turning that curiosity into repeatable engineering—testing changes in disposable environments,
+                automating documentation, and planning for recovery before something breaks.
+            </p>
+            <p>
+                Next on the list is finishing Ansible coverage across the remaining nodes and refining the automation as the setup evolves, and earning certifications in tools I already use daily—such as Terraform, GitHub Actions, and Red Hat.
+                If you enjoy talking Linux internals, infrastructure as code, or reliable operations—or
+                <strong>you are looking for someone with that mindset for a DevOps or platform engineering team</strong>—feel free to explore the repositories or reach out.
+            </p>
+        </div>
+    </section>
+    <!--# include virtual="/includes/gallery_link.html" -->
+    <!--# include virtual="/includes/footer.html" -->
+</body>
