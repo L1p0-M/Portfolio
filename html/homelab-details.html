@@ -134,7 +134,7 @@
                     <g transform="translate(820, 88)">
                         <rect x="0" y="0" width="235" height="100" rx="8" fill="#132240" stroke="rgba(74, 158, 255, 0.2)"/>
                         <text x="15" y="25" font-size="13" font-weight="600" fill="#e2e8f0">Media VM</text>
-                        <text x="130" y="25" font-size="10" fill="#64748b">Ubuntu</text>
+                        <text x="130" y="25" font-size="10" fill="#64748b">Ubuntu Server</text>
                         <text x="15" y="50" font-size="11" fill="#94a3b8">Public Media Server</text>
                         <text x="15" y="70" font-size="10" fill="#38bdf8">Isolated DMZ Zone</text>
                         <text x="15" y="85" font-size="10" fill="#64748b">Plex/Jellyfin/Arr Stack</text>
@@ -144,7 +144,7 @@
                     <g transform="translate(25, 200)">
                         <rect x="0" y="0" width="250" height="100" rx="8" fill="#132240" stroke="rgba(74, 158, 255, 0.2)"/>
                         <text x="15" y="25" font-size="13" font-weight="600" fill="#e2e8f0">Docs-Monitoring VM</text>
-                        <text x="175" y="25" font-size="10" fill="#64748b">Ubuntu</text>
+                        <text x="175" y="25" font-size="10" fill="#64748b">Ubuntu Server</text>
                         <text x="15" y="50" font-size="11" fill="#94a3b8">Prometheus &amp; Grafana</text>
                         <text x="15" y="70" font-size="10" fill="#64748b">Speedtest exporter</text>
                         <text x="15" y="85" font-size="10" fill="#38bdf8">Central Metrics Collector</text>
@@ -160,7 +160,7 @@
                         <text x="15" y="85" font-size="10" fill="#38bdf8">Integrates w/ Voice Agent</text>
                     </g>
 
-                    <!-- WHPrinter VM (Mérete igazítva a többi VM-hez!) -->
+                    <!-- WHPrinter VM -->
                     <g transform="translate(555, 200)">
                         <rect x="0" y="0" width="250" height="100" rx="8" fill="#132240" stroke="rgba(74, 158, 255, 0.2)"/>
                         <text x="15" y="25" font-size="13" font-weight="600" fill="#e2e8f0">WHPrinter VM</text>
@@ -169,6 +169,16 @@
                         <text x="15" y="50" font-size="11" fill="#94a3b8">USB to Wireless Printer</text>
                         <text x="15" y="70" font-size="10" fill="#64748b">Lightweight Alpine Linux</text>
                         <text x="15" y="85" font-size="10" fill="#64748b">CUPS / AirPrint Server</text>
+                    </g>
+                    
+                    <!-- DEV VM -->
+                    <g transform="translate(820, 200)">
+                        <rect x="0" y="0" width="235" height="100" rx="8" fill="#132240" stroke="rgba(74, 158, 255, 0.2)"/>
+                        <text x="15" y="25" font-size="13" font-weight="600" fill="#e2e8f0">Dev VM</text>
+                        <text x="130" y="25" font-size="10" fill="#64748b">Ubuntu Server</text>
+                        <text x="15" y="50" font-size="11" fill="#94a3b8">Dev Environment</text>
+                        <text x="15" y="70" font-size="10" fill="#38bdf8">Emphemeral</text>
+                        <text x="15" y="85" font-size="10" fill="#64748b">Recreated using a workflow</text>
                     </g>
 
                     <!-- --- LXC CONTAINERS SECTION --- -->
@@ -319,9 +329,12 @@
 
             </svg>
         </div>
+    </section>
+    <section id="infrastructure" class="section section-alt">
+        <div class="section-divider"></div>
+        <h2 class="section-title">Infrastructure Breakdown</h2>
 
         <!-- Infrastructure Breakdown -->
-        <h3 style="color: var(--accent-blue); font-size: 1.5rem; margin-bottom: 1.5rem;">Infrastructure Breakdown</h3>
 
         <div class="about-grid" style="margin-bottom: 4rem;">
             <div class="about-text">
@@ -348,14 +361,17 @@
                 </ul>
             </div>
         </div>
+    </section>
+    <section id="ci-cd-pipelines" class="section">
+        <div class="section-divider"></div>
+        <h2 class="section-title">CI/CD &amp; GitOps Workflow</h2>
 
         <!-- CI/CD Pipeline -->
-        <h3 style="color: var(--accent-blue); font-size: 1.5rem; margin-bottom: 1.5rem;">CI/CD &amp; GitOps Workflow</h3>
 
         <div style="background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 16px; padding: 2.5rem; margin-bottom: 3rem;">
             <svg class="architecture-diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="100%" height="100%" style="background-color: #0a1628; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; color: #e2e8f0; border-radius: 12px; border: 1px solid rgba(74, 158, 255, 0.12); box-shadow: 0 10px 30px rgba(0,0,0,0.5);">
     
-                <!-- Definíciók (Nyilak, Árnyékok, Gradiensek) -->
+                <!-- Definitions -->
                 <defs>
                     <marker id="arrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
                         <path d="M 0 1 L 10 5 L 0 9 z" fill="#4a9eff" />
@@ -369,9 +385,9 @@
                     </filter>
                 </defs>
 
-                <!-- --- 1. SZEKCIÓ: INICIÁLÁS & PULL REQUEST --- -->
+                <!-- --- 1.INIT & PULL REQUEST --- -->
                 <g transform="translate(50, 50)">
-                    <!-- Szekció háttérkártya -->
+                    <!-- Background -->
                     <rect x="0" y="0" width="1100" height="220" rx="12" fill="#0f1d35" stroke="rgba(74, 158, 255, 0.12)" stroke-width="1" />
                     <text x="30" y="30" font-size="14" font-weight="600" fill="#38bdf8" letter-spacing="0.5">1. DEVELOPMENT &amp; PULL REQUEST CHECKS</text>
 
@@ -383,7 +399,7 @@
                         <text x="90" y="90" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" fill="#38bdf8">🔒 Locked / Safe</text>
                     </g>
 
-                    <!-- Nyíl Main-ből -->
+                    <!-- Arrow from Main -->
                     <path d="M 215 120 L 270 120" stroke="#4a9eff" stroke-width="2" marker-end="url(#arrow)" />
                     <text x="242" y="110" text-anchor="middle" font-size="11" fill="#94a3b8">Push / PR</text>
 
@@ -396,7 +412,7 @@
                         <text x="90" y="105" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#64748b">(.env encrypted w/ SOPS+age)</text>
                     </g>
 
-                    <!-- Nyíl Checkekhez -->
+                    <!-- Arrow to checks -->
                     <path d="M 458 120 L 510 120" stroke="#4a9eff" stroke-width="2" marker-end="url(#arrow)" />
 
                     <!-- Automated Checks (CI) -->
@@ -404,18 +420,19 @@
                         <rect x="0" y="0" width="555" height="140" rx="8" fill="#132240" stroke="rgba(74, 158, 255, 0.12)" />
                         <text x="20" y="30" font-size="14" font-weight="600" fill="#4a9eff">Automated PR Validation Checks</text>
                         
-                        <!-- Check elemek -->
+                        <!-- Checks -->
                         <g transform="translate(20, 45)">
                             <rect x="0" y="0" width="165" height="75" rx="6" fill="#0a1628" stroke="rgba(74, 158, 255, 0.2)" />
                             <text x="82.5" y="25" text-anchor="middle" font-size="12" font-weight="600" fill="#e2e8f0">Security &amp; Static</text>
                             <text x="82.5" y="45" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" fill="#38bdf8">Gitleaks &amp; CodeQL</text>
+                            <text x="82.5" y="60" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" fill="#38bdf8">Trivy Check</text>
                         </g>
 
                         <g transform="translate(195, 45)">
                             <rect x="0" y="0" width="165" height="75" rx="6" fill="#0a1628" stroke="rgba(74, 158, 255, 0.2)" />
                             <text x="82.5" y="25" text-anchor="middle" font-size="12" font-weight="600" fill="#e2e8f0">Linting Rules</text>
-                            <text x="82.5" y="45" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#38bdf8">Ansible-lint / Yamllint</text>
-                            <text x="82.5" y="60" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#94a3b8">+ Compose validation</text>
+                            <text x="82.5" y="45" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8" fill="#38bdf8">Ansible / Yaml / Python-lint</text>
+                            <text x="82.5" y="60" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="8" fill="#38bdf8">Compose / Terraform validation</text>
                         </g>
 
                         <g transform="translate(370, 45)">
@@ -427,13 +444,13 @@
                     </g>
                 </g>
 
-                <!-- --- 2. SZEKCIÓ: MERGE & DEPLOYMENT --- -->
+                <!-- --- 2.: MERGE & DEPLOYMENT --- -->
                 <g transform="translate(50, 290)">
-                    <!-- Szekció háttérkártya -->
+                    <!-- Background -->
                     <rect x="0" y="0" width="1100" height="300" rx="12" fill="#0f1d35" stroke="rgba(74, 158, 255, 0.12)" stroke-width="1" />
                     <text x="30" y="30" font-size="14" font-weight="600" fill="#38bdf8" letter-spacing="0.5">2. MERGE TO MAIN &amp; TARGETED DEPLOYMENT</text>
 
-                    <!-- Merge esemény -->
+                    <!-- Merge event -->
                     <g transform="translate(30, 60)">
                         <rect x="0" y="0" width="180" height="210" rx="8" fill="#132240" stroke="#38bdf8" stroke-width="1.5" />
                         <text x="90" y="35" text-anchor="middle" font-size="15" font-weight="600" fill="#e2e8f0">Merge to Main</text>
@@ -445,10 +462,10 @@
                         <text x="90" y="185" text-anchor="middle" font-size="10" fill="#38bdf8">Jinja2 templates ➔ Configs</text>
                     </g>
 
-                    <!-- Nyíl a szétágazáshoz -->
+                    <!-- Arrow -->
                     <path d="M 215 165 L 265 165" stroke="#4a9eff" stroke-width="2" marker-end="url(#arrow)" />
 
-                    <!-- Deployment ágak -->
+                    <!-- Deployment -->
                     <g transform="translate(275, 60)">
                         <rect x="0" y="0" width="800" height="210" rx="8" fill="#132240" stroke="rgba(74, 158, 255, 0.12)" />
                         <text x="20" y="30" font-size="14" font-weight="600" fill="#4a9eff">Conditional Infrastructure Deployment</text>
@@ -482,9 +499,9 @@
                     </g>
                 </g>
 
-                <!-- --- 3. SZEKCIÓ: POST-DEPLOYMENT DOCS & AUTOMATION --- -->
+                <!-- --- 3.: POST-DEPLOYMENT DOCS & AUTOMATION --- -->
                 <g transform="translate(50, 610)">
-                    <!-- Szekció háttérkártya -->
+                    <!-- Background -->
                     <rect x="0" y="0" width="1100" height="230" rx="12" fill="#0f1d35" stroke="rgba(74, 158, 255, 0.12)" stroke-width="1" />
                     <text x="30" y="30" font-size="14" font-weight="600" fill="#38bdf8" letter-spacing="0.5">3. POST-DEPLOYMENT DOCUMENTATION AUTOMATION</text>
 
@@ -493,24 +510,24 @@
                         <rect x="0" y="0" width="220" height="150" rx="8" fill="#132240" stroke="rgba(74, 158, 255, 0.2)" />
                         <text x="110" y="35" text-anchor="middle" font-size="14" font-weight="600" fill="#e2e8f0">Terraform Update</text>
                         <text x="110" y="60" text-anchor="middle" font-size="11" fill="#94a3b8">If Terraform modified</text>
-                        <text x="110" y="90" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" fill="#38bdf8">📄 terraform.tfvars</text>
+                        <text x="110" y="90" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" fill="#38bdf8">📄 Resources</text>
                         <text x="110" y="115" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" fill="#38bdf8">📊 metadata.yaml</text>
                     </g>
 
-                    <!-- Nyíl -->
+                    <!-- Arrow -->
                     <path d="M 255 130 L 325 130" stroke="#4a9eff" stroke-width="2" marker-end="url(#arrow)" />
                     <text x="290" y="120" text-anchor="middle" font-size="11" fill="#64748b">Triggers CI</text>
 
                     <!-- README Generator Workflow -->
                     <g transform="translate(330, 55)">
                         <rect x="0" y="0" width="350" height="150" rx="8" fill="#132240" stroke="#4a9eff" stroke-width="1.5" filter="url(#glow)"/>
-                        <text x="175" y="35" text-anchor="middle" font-size="14" font-weight="600" fill="#e2e8f0">README Generator Workflow</text>
-                        <text x="175" y="65" text-anchor="middle" font-size="11" fill="#94a3b8">Automatically parses variables and metadata</text>
-                        <text x="175" y="95" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" fill="#38bdf8">⚙️ Generates Host README.md</text>
+                        <text x="175" y="35" text-anchor="middle" font-size="12" font-weight="600" fill="#e2e8f0">README / Inventory Generator Workflow</text>
+                        <text x="175" y="65" text-anchor="middle" font-size="11" fill="#94a3b8">Automatically parses outputs and metadata</text>
+                        <text x="175" y="95" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" fill="#38bdf8">⚙️ Generates Host README.md and Ansible Inventory</text>
                         <text x="175" y="120" text-anchor="middle" font-size="10" fill="#64748b">Self-documenting homelab architecture</text>
                     </g>
 
-                    <!-- Nyíl -->
+                    <!-- Arrow -->
                     <path d="M 685 130 L 755 130" stroke="#4a9eff" stroke-width="2" marker-end="url(#arrow)" />
                     <text x="720" y="120" text-anchor="middle" font-size="11" fill="#64748b">Opens PR</text>
 
@@ -519,15 +536,19 @@
                         <rect x="0" y="0" width="310" height="150" rx="8" fill="#132240" stroke="rgba(74, 158, 255, 0.2)" />
                         <text x="155" y="35" text-anchor="middle" font-size="14" font-weight="600" fill="#e2e8f0">Documentation PR</text>
                         <text x="155" y="65" text-anchor="middle" font-size="11" fill="#94a3b8">Submits automated PR for review</text>
-                        <text x="155" y="95" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" fill="#38bdf8">🔄 Automatic README Update</text>
-                        <text x="155" y="120" text-anchor="middle" font-size="10" fill="#64748b">Keeps repository documentation fresh</text>
+                        <text x="155" y="85" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" fill="#38bdf8">🔄 Automatic README Update</text>
+                        <text x="155" y="105" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="11" fill="#38bdf8">🔄 Automatic Inventory Update</text>
+                        <text x="155" y="125" text-anchor="middle" font-size="10" fill="#64748b">Keeps repository documentation/Inventory fresh</text>
                     </g>
                 </g>
             </svg>
         </div>
+    </section>
+    <section id="technology-stack" class="section">
+        <div class="section-divider"></div>
+        <h2 class="section-title">Technology Stack</h2>
 
         <!-- Technology Stack -->
-        <h3 style="color: var(--accent-blue); font-size: 1.5rem; margin-bottom: 1.5rem;">Technology Stack</h3>
 
         <div class="projects-grid" style="margin-bottom: 4rem;">
             <div class="project-card">
@@ -611,11 +632,48 @@
                 </div>
             </div>
         </div>
+    </section>
+    <section id="how-i-work" class="section section-alt">
+        <div class="section-divider"></div>
+        <h2 class="section-title">Curious How I Work?</h2>
+        <div class="about-text">
+            <p>Explore a few milestone pull requests showing planning, CI checks, self-review, and iteration in practice:</p>
+            <ul class="pr-list">
+                <li>
+                    <a href="https://github.com/L1p0-M/Homelab/pull/232"><strong>PR #232</strong></a>
+                    — Multi-node Terraform &amp; SOPS bootstrap with cloud-init templates across Proxmox, Cloudflare, and Nginx Proxy Manager.
+                </li>
+                <li>
+                    <a href="https://github.com/L1p0-M/Homelab/pull/242"><strong>PR #242</strong></a>
+                    — Post-merge Python generator syncing Ansible inventory and host READMEs directly from Terraform outputs.
+                </li>
+                <li>
+                    <a href="https://github.com/L1p0-M/Homelab/pull/264"><strong>PR #264</strong></a>
+                    &amp;
+                    <a href="https://github.com/L1p0-M/Homelab/pull/269"><strong>PR #269</strong></a>
+                    — Dynamic matrix Trivy container vulnerability scanning with PR comments, truncation safeguards, and downloadable artifacts.
+                </li>
+                <li>
+                    <a href="https://github.com/L1p0-M/Homelab/pull/276"><strong>PR #276</strong></a>
+                    — Declarative TrueNAS configuration using the official provider for logical shares, snapshots, and maintenance tasks.
+                </li>
+                <li>
+                    <a href="https://github.com/L1p0-M/Homelab/pull/271"><strong>PR #271</strong></a>
+                    &amp;
+                    <a href="https://github.com/L1p0-M/Homelab/pull/300"><strong>PR #300</strong></a>
+                    — Cross-distro disaster recovery script (<code>bootstrap.py</code>) with self-managed <code>.venv</code>, Arch/Ubuntu/Debian setup, and <code>TF_VAR_</code> to SOPS fallbacks.
+                </li>
+                <li>
+                    <a href="https://github.com/L1p0-M/Homelab/pull/305"><strong>PR #305</strong></a>
+                    — Reusable Ansible workflow and on-demand ephemeral dev VM pipeline completing destroy, recreate, and setup in ~4 minutes.
+                </li>
+            </ul>
+        </div>
+    </section>
 
         <!-- Gallery Link -->
         <!--# include virtual="/includes/gallery_link.html" -->
 
-    </section>
 
     <!-- ==================== Footer ==================== -->
     <!--# include virtual="/includes/footer.html" -->

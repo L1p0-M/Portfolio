@@ -526,6 +526,10 @@ a:hover {
     background: var(--accent-glow);
 }
 
+.pr-list {
+    padding-inline-start: revert;
+}
+
 /* --- Contact --- */
 .contact-grid {
     display: grid;
