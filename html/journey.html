@@ -219,7 +219,7 @@
             </p>
             <p>
                 After bringing the infrastructure under version control, I used Ansible to automate system configuration.
-                Within a week, the complete configuration of my main node was consolidated into a maintainable <code>site.yml</code> playbook using <strong>Ansible</strong>.
+                Within a week, the complete configuration of my main node was consolidated into a maintainable <code>site.yml</code> playbook.
                 To keep documentation and inventory aligned automatically, a post-merge Python generator parses Terraform outputs to update Ansible inventory files and READMEs, while my <strong>Cortana-Renovate</strong> bot opens pull requests for provider and container image updates.</p>
             </p>
             <p>
@@ -229,7 +229,7 @@
             <p>
                 For full recovery, the repository includes a <strong>Python-based disaster recovery script</strong> alongside a documented <code>.env.template</code> file covering the <strong>SOPS key</strong> and <strong>Terraform backend secrets</strong>.
                 On a fresh <strong>Arch Linux</strong>, <strong>Ubuntu</strong>, or <strong>Debian</strong> host, the script bootstraps its own virtual environment, installs required CLI dependencies, and rebuilds the stack end to end.
-                Interactive prompts accept freshly generated <strong>API keys and credentials</strong> via <code>TF_VAR_</code> overrides, falling back to SOPS defaults when left empty.</p>
+                Interactive prompts accept freshly generated <strong>API keys and credentials</strong> via <code>TF_VAR_</code> overrides, falling back to SOPS defaults when left empty.
                 Turning recovery into a repeatable, documented, and largely unattended process.
             </p>
             <p>
@@ -262,9 +262,9 @@
                 automating documentation, and planning for recovery before something breaks.
             </p>
             <p>
-                Next on the list is finishing Ansible coverage across the remaining nodes and refining the automation as the setup evolves, and earning certifications in tools I already use daily—such as Terraform, GitHub Actions, and Red Hat.
+                Next on the list is finishing Ansible coverage across the remaining nodes, refining the automation as the setup evolves, and earning certifications in tools I already use daily—such as Terraform, GitHub Actions, and Red Hat.
                 If you enjoy talking Linux internals, infrastructure as code, or reliable operations—or
-                <strong>you are looking for someone with that mindset for a DevOps or platform engineering team</strong>—feel free to explore the repositories or reach out.
+                <strong>you are looking for someone with that mindset for a DevOps or platform engineering team</strong>—feel free to explore the repositories or <a href="/#contact">reach out</a>.
             </p>
         </div>
     </section>
